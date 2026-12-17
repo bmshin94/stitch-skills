@@ -1,0 +1,40 @@
+{
+  "name": "stitch-design",
+  "version": "1.0.0",
+  "description": "Google Stitch용 디자인 워크플로: 코드를 디자인으로 변환하고, 화면을 생성하고, 디자인 시스템을 관리하고, HTML을 추출하고, 에셋을 업로드합니다.",
+  "author": {
+    "name": "google-labs-code"
+  },
+  "homepage": "https://github.com/google-labs-code/stitch-skills",
+  "repository": "https://github.com/google-labs-code/stitch-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "stitch",
+    "design",
+    "code-to-design",
+    "design-system",
+    "html-extraction",
+    "mcp",
+    "ui-generation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Stitch Design",
+    "shortDescription": "Google Stitch용 디자인 워크플로",
+    "longDescription": "Google Stitch 디자인 워크플로로 프론트엔드 코드를 Stitch 디자인으로 변환하고, 화면을 생성·수정하고, 디자인 시스템을 관리하고, 정적 HTML과 DESIGN.md 파일을 추출하고, 로컬 에셋을 Stitch 프로젝트에 업로드합니다.",
+    "developerName": "google-labs-code",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/google-labs-code/stitch-skills",
+    "defaultPrompt": [
+      "이 프론트엔드 코드를 Stitch 프로젝트에 업로드해 줘",
+      "Stitch로 모바일 앱 화면을 만들어 줘",
+      "이 DESIGN.md를 내 Stitch 화면들에 적용해 줘"
+    ],
+    "brandColor": "#1A73E8",
+    "screenshots": []
+  }
+}
