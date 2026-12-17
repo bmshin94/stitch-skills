@@ -1,0 +1,20 @@
+{
+  "name": "stitch-utilities",
+  "description": "Google Stitch용 디자인 유틸리티 및 보조 도구 — DESIGN.md 명세를 생성하고, 프롬프트를 개선하고, stitch-loop로 다중 페이지 사이트를 만들고, 프리미엄 디자인 기준을 적용합니다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "google-labs-code"
+  },
+  "homepage": "https://github.com/google-labs-code/stitch-skills",
+  "repository": "https://github.com/google-labs-code/stitch-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "stitch",
+    "design-system",
+    "prompt-engineering",
+    "design-md",
+    "site-md",
+    "website-generation",
+    "ui-standards"
+  ]
+}

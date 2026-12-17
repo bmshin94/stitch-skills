@@ -1,0 +1,41 @@
+{
+  "name": "stitch-utilities",
+  "version": "1.0.0",
+  "description": "Google Stitch용 디자인 유틸리티: DESIGN.md 명세 생성, SITE.md 헌법 작성, 프롬프트 개선, stitch-loop 워크플로 실행을 지원합니다.",
+  "author": {
+    "name": "google-labs-code"
+  },
+  "homepage": "https://github.com/google-labs-code/stitch-skills",
+  "repository": "https://github.com/google-labs-code/stitch-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "stitch",
+    "design-system",
+    "prompt-engineering",
+    "design-md",
+    "site-md",
+    "website-generation",
+    "ui-standards"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Stitch Utilities",
+    "shortDescription": "Stitch 디자인 작업용 유틸리티",
+    "longDescription": "Google Stitch 보조 유틸리티로 DESIGN.md 명세를 생성하고, SITE.md 프로젝트 헌법을 만들고, UI 프롬프트를 개선하고, 다중 페이지 stitch-loop 워크플로를 실행합니다.",
+    "developerName": "google-labs-code",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/google-labs-code/stitch-skills",
+    "defaultPrompt": [
+      "이 Stitch 프로젝트의 DESIGN.md를 만들어 줘",
+      "내 웹사이트 요구사항으로 SITE.md를 만들어 줘",
+      "이 대략적인 UI 프롬프트를 Stitch용으로 개선해 줘",
+      "stitch-loop로 다중 페이지 웹사이트를 만들어 줘"
+    ],
+    "brandColor": "#F9AB00",
+    "screenshots": []
+  }
+}

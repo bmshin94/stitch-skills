@@ -1,0 +1,21 @@
+{
+  "name": "stitch-build",
+  "description": "Google Stitch용 코드 생성 및 빌드 도구 — 디자인을 React 컴포넌트로 변환하고, Remotion으로 소개 영상을 생성하고, shadcn/ui를 통합합니다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "google-labs-code"
+  },
+  "homepage": "https://github.com/google-labs-code/stitch-skills",
+  "repository": "https://github.com/google-labs-code/stitch-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "stitch",
+    "react",
+    "components",
+    "remotion",
+    "shadcn-ui",
+    "react-vite-dashboard",
+    "code-generation",
+    "video"
+  ]
+}

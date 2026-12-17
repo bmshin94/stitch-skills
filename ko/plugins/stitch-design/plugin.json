@@ -1,0 +1,20 @@
+{
+  "name": "stitch-design",
+  "description": "Google Stitch용 디자인 워크플로 — 코드를 디자인으로 변환하고, 텍스트/이미지로 화면을 생성하고, 디자인 시스템을 관리하고, 정적 HTML을 추출하고, 에셋을 업로드합니다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "google-labs-code"
+  },
+  "homepage": "https://github.com/google-labs-code/stitch-skills",
+  "repository": "https://github.com/google-labs-code/stitch-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "stitch",
+    "design",
+    "code-to-design",
+    "design-system",
+    "html-extraction",
+    "mcp",
+    "ui-generation"
+  ]
+}
